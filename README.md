@@ -65,6 +65,10 @@ Webアプリケーション開発を中心に活動している学生エンジ�
 日常生活の管理をよりシンプルにすることを目指し、
 個人開発に取り組んでいます。
 
+**Tech Stack:** Python / FastAPI / React / TypeScript
+
+`Personal Development` `In Progress`
+
 
 ---
 
