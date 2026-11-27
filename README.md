@@ -65,32 +65,6 @@ Webアプリケーション開発を中心に活動している学生エンジ�
 日常生活の管理をよりシンプルにすることを目指し、
 個人開発に取り組んでいます。
 
-**Tech Stack:** Python / FastAPI / React / TypeScript
-
-`Personal Development` `In Progress`
-
-### Lost and Found Matching
-
-学校内の落とし物を効率的に探すための
-マッチングアプリケーション。
-
-プロダクトオーナーとして、要件定義や
-プロダクトバックログの管理を担当しています。
-
-[View Repository](https://github.com/New119/Lost-and-found-matching)
-
-`Team Development` `Product Owner`
-
-### Turn-Based Card Game
-
-Rubyを使用したターン制カードゲーム。
-
-チーム開発を通じて、バックエンド開発や
-GitHubを活用した共同開発を学んでいます。
-
-[View Repository](https://github.com/New119/Technical-high-school)
-
-`Team Development` `Backend`
 
 ---
 
