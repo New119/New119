@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Ryota 👋
+# Hi there, I'm New 👋
 
 ### Student Engineer | Web Development | AI-Driven Development
 
